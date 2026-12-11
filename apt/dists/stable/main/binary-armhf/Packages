@@ -1,15 +1,15 @@
 Package: breakthrough
-Version: 0.106.0
+Version: 0.106.1
 Architecture: armhf
 Maintainer: jagottsicher <jagottsicher@gmx.net>
-Installed-Size: 20179
+Installed-Size: 20243
 Homepage: https://github.com/jagottsicher/breakthrough
 Priority: optional
 Section: 
-Filename: pool/main/b/breakthrough/breakthrough_0.106.0_armhf.deb
-Size: 7754162
-SHA256: 5ad7e210c3858ff1b9617e177be21e8f3bafacc75c3e93d45f72203a1069ad72
-SHA1: d73fcdd9713b9bb5e10a20cd9bb88f037600d0f3
-MD5sum: 9b1f006e34c12e7afa6900ef04eceb64
+Filename: pool/main/b/breakthrough/breakthrough_0.106.1_armhf.deb
+Size: 7770524
+SHA256: b7455c00ad33c2a3b763120a65a8db5a45aa942a54cc72e20c35bf5a0f294993
+SHA1: 9314184a40a22bd5e2a3e51e5378c9f6b8314195
+MD5sum: ed87d4dee47caaae98d70e80020b37aa
 Description: POSIX-friendly, window/menu-based TUI file manager for the terminal, inspired by the Windows 3.11 UX.
 
