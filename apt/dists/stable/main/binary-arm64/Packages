@@ -1,15 +1,15 @@
 Package: breakthrough
-Version: 0.106.1
+Version: 0.107.0
 Architecture: arm64
 Maintainer: jagottsicher <jagottsicher@gmx.net>
-Installed-Size: 19731
+Installed-Size: 19987
 Homepage: https://github.com/jagottsicher/breakthrough
 Priority: optional
 Section: 
-Filename: pool/main/b/breakthrough/breakthrough_0.106.1_arm64.deb
-Size: 7325546
-SHA256: b582cf1dd046c8ce5867f6c50936e34f86299933bb1c8636d7dc0ea3318b270a
-SHA1: c183ffa86babe3991392938c975f7d6d265e50ac
-MD5sum: 678c8c9d0f19292e448168f85ece085b
+Filename: pool/main/b/breakthrough/breakthrough_0.107.0_arm64.deb
+Size: 7435164
+SHA256: 804635a953879439045c4b0c6d8e1990bfc332a72f25b15a0053dc9a2ff6ebc9
+SHA1: 28dbc1fab48a55f9a79940d5a5e3a4efb773ceb1
+MD5sum: d6e25ca615b67466304254d1830add95
 Description: POSIX-friendly, window/menu-based TUI file manager for the terminal, inspired by the Windows 3.11 UX.
 
